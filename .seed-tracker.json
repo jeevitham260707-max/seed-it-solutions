@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
       "lastSolvedAt": "2026-12-16T07:15:19.277Z"
+    },
+    "Q0.11": {
+      "questionId": "Q0.11",
+      "title": "Sum of Two Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.11-sum-of-two-integers",
+      "lastSolvedAt": "2026-12-16T15:24:44.441Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T07:15:19.277Z"
+  "lastSynced": "2026-12-16T15:24:44.441Z"
 }

@@ -15,10 +15,10 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-01 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) |
 | 2027-01-01 | [Q268 - Missing Number](./Problems/Level-1/General/Q268-missing-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q268-missing-number) |
 | 2027-01-01 | [Q0.240 - Check Consecutive Elements in Array](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) |
 | 2027-01-01 | [Q1137 - N-th Tribonacci Number Problem](./Problems/Level-1/General/Q1137-n-th-tribonacci-number-problem) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q1137-n-th-tribonacci-number-problem) |
-| 2027-01-01 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) |
 | 2027-01-01 | [Q0.228 - Second Largest Element in Array](./Problems/Level-1/General/Q0.228-second-largest-element-in-array) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.228-second-largest-element-in-array) |
 | 2026-12-31 | [Q0.227 - Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) |
 | 2026-12-30 | [Q0.321 - Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.321-valid-anagram) |

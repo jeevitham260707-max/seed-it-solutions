@@ -4,17 +4,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-33%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-8-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-25-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-34%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-8-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-26-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 26 solutions
+- **PYTHON**: 27 solutions
 - **CODE**: 7 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-01 | [Q268 - Missing Number](./Problems/Level-1/General/Q268-missing-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q268-missing-number) |
 | 2027-01-01 | [Q0.240 - Check Consecutive Elements in Array](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) |
 | 2027-01-01 | [Q1137 - N-th Tribonacci Number Problem](./Problems/Level-1/General/Q1137-n-th-tribonacci-number-problem) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q1137-n-th-tribonacci-number-problem) |
 | 2027-01-01 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) |
@@ -39,12 +40,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
 | 2026-12-18 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
 | 2026-12-18 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) |
-| 2026-12-18 | [Q0.6 - Read and Print Character](./Problems/Level-1/Math/Q0.6-read-and-print-character) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.6-read-and-print-character) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (33 Problems)</b></summary>
+<summary><b>Level 1 (34 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · python
@@ -78,6 +78,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.269 — Most Frequent Character in String](./Problems/Level-1/General/Q0.269-most-frequent-character-in-string) `Easy` · python
 - [Q0.321 — Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) `Easy` · python
 - [Q0.323 — Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) `Easy` · python
+- [Q268 — Missing Number](./Problems/Level-1/General/Q268-missing-number) `Easy` · python
 - [Q1137 — N-th Tribonacci Number Problem](./Problems/Level-1/General/Q1137-n-th-tribonacci-number-problem) `Easy` · python
 
 </details>

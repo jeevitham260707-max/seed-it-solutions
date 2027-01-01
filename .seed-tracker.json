@@ -458,8 +458,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q1137-n-th-tribonacci-number-problem",
       "lastSolvedAt": "2027-01-01T16:04:32.974Z"
+    },
+    "Q0.240": {
+      "questionId": "Q0.240",
+      "title": "Check Consecutive Elements in Array",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array",
+      "lastSolvedAt": "2027-01-01T16:04:35.542Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T16:04:32.974Z"
+  "lastSynced": "2027-01-01T16:04:35.542Z"
 }
